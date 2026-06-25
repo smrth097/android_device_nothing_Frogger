@@ -173,6 +173,9 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/fingerprint \
     qcom/opensource/touch-drivers
 
+# Lineage Health
+TARGET_HEALTH_CHARGING_CONTROL_CHARGING_PATH := /proc/charger/usb_charger_en
+
 # Partitions
 BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := odm product system system_dlkm system_ext vendor vendor_dlkm
 BOARD_QTI_DYNAMIC_PARTITIONS_SIZE := 9659482112 # BOARD_SUPER_PARTITION_SIZE - 4MiB
