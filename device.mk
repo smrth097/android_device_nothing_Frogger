@@ -419,6 +419,7 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     packages/apps/ParanoidGlyph \
     packages/apps/GlyphAdapter \
+    hardware/qcom/wlan \
     kernel/nothing/sm7635 \
     hardware/qcom/wlan/qcwcn
 
