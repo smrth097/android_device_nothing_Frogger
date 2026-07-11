@@ -366,6 +366,7 @@ PRODUCT_COPY_FILES += \
 TARGET_COMMON_QTI_COMPONENTS := \
     bt \
     perf \
+    wfd \
     wlan
 
 # Ramdisk
