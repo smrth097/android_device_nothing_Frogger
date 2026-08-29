@@ -421,7 +421,8 @@ PRODUCT_SOONG_NAMESPACES += \
     packages/apps/GlyphAdapter \
     hardware/qcom/wlan \
     kernel/nothing/sm7635 \
-    hardware/qcom/wlan/qcwcn
+    hardware/qcom/wlan/qcwcn \
+    hardware/qcom/wlan/qcwcn/wpa_supplicant_8_lib
 
 # Storage
 PRODUCT_CHARACTERISTICS := nosdcard
