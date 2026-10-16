@@ -19,7 +19,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'vendor/qcom/common/vendor/perf',
+    'vendor/qcom/common/vendor/perf-legacy',
 ]
 
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
