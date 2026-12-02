@@ -155,6 +155,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.demura-service
 
 
+# Essential Key
+PRODUCT_PACKAGES += \
+    EssentialKey
+
 # eUICC
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.telephony.euicc.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_JPN/android.hardware.telephony.euicc.xml \
