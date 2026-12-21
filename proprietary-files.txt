@@ -1727,3 +1727,7 @@ vendor/etc/wifi/qca6750/WCNSS_qcom_cfg.ini;SYMLINK=vendor/firmware/wlan/qca_cld/
 
 # Widevine
 vendor/apex/com.google.android.widevine.nonupdatable.apex
+
+# QSPM
+vendor/lib64/libqspm-mem-utils-vendor.so
+vendor/lib64/vendor.qti.qspmhal-V1-ndk.so
