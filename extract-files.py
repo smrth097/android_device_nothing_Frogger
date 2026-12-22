@@ -19,6 +19,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
+    'hardware/qcom-caf/sm8650',
     'vendor/qcom/common/vendor/perf-legacy',
 ]
 
